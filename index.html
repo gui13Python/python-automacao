@@ -1,0 +1,947 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Automação com Python para Iniciantes</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Google AdSense (COLE SEU CÓDIGO AQUI) -->
+    <!--
+    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXX"
+     crossorigin="anonymous"></script>
+    -->
+</head>
+<body>
+
+<header>
+    <h1>🚀 Automação com Python</h1>
+    <p>Aprenda a automatizar tarefas mesmo sem saber programar</p>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#modulos">Conteúdo</a>
+    <a href="#cta">Começar</a>
+</nav>
+
+
+
+<section id="sobre">
+    <h2>💡 Curso para quem nunca programou</h2>
+    <p>
+        Aprenda automação com Python de forma simples, prática e direta.
+        Sem teoria complicada — apenas o que você precisa para ganhar tempo no dia a dia.
+    </p>
+</section>
+
+<section id="modulos">
+    <h2>📚 Conteúdo do Curso</h2>
+
+    <div class="modulo">
+        <h3>📌 Módulo 1: Básico do PyAutoGUI</h3>
+        <ul>
+            <li>Instalação e configuração</li>
+            <li>Primeiros comandos (click, write, press)</li>
+        </ul>
+        <section id="modulo1" class="modulo">
+    <h2>📌 Módulo 1: Básico do PyAutoGUI (Passo a Passo)</h2>
+
+    <p>
+        Vamos direto ao ponto: você vai aprender na prática como instalar e usar
+        o PyAutoGUI para automatizar tarefas no seu computador.
+    </p>
+
+    <div class="conteudo">
+
+        <p>
+            Acesse o site oficial do Python, baixe e instale. Durante a instalação,
+            marque a opção <strong>"Add Python to PATH"</strong>.
+            <br><br>
+            <div class="passo">
+    <h3>🔧 PASSO 1: Instalar o Python (Guia Completo)</h3>
+
+    <p>
+        Antes de começar a automação, você precisa instalar o Python no seu computador.
+        Siga exatamente os passos abaixo:
+    </p>
+
+    <h4>🌐 1. Acessar o site oficial</h4>
+    <p>
+        Abra seu navegador e acesse o site oficial do Python:
+        <br>
+        👉 https://www.python.org
+    </p>
+
+    <h4>⬇️ 2. Baixar o Python</h4>
+    <p>
+        Clique no botão <strong>"Download Python"</strong> (geralmente já aparece a versão mais recente).
+    </p>
+
+    <h4>⚠️ 3. Muito importante (NÃO PULE)</h4>
+    <p>
+        Antes de clicar em instalar, marque a opção:
+    </p>
+
+    <pre>Add Python to PATH</pre>
+
+    <p>
+        ✔ Isso permite executar comandos Python em qualquer lugar do sistema.
+        <br>
+        ❌ Se não marcar, o Python pode não funcionar corretamente no CMD.
+    </p>
+
+    <h4>🖥️ 4. Instalar</h4>
+    <p>
+        Clique em <strong>"Install Now"</strong> e aguarde a instalação terminar.
+    </p>
+
+    <h4>✅ 5. Verificar se deu certo</h4>
+    <p>
+        Após instalar, abra o Prompt de Comando (CMD) e digite:
+    </p>
+
+    <pre>python --version</pre>
+
+    <p>
+        Se aparecer algo como:
+    </p>
+
+    <pre>Python 3.x.x</pre>
+
+    <p>
+        🎉 Pronto! O Python foi instalado com sucesso.
+    </p>
+
+    <h4>🚨 Possível erro (e solução)</h4>
+    <p>
+        Se aparecer erro, tente:
+    </p>
+
+    <pre>py --version</pre>
+
+    <p>
+        Ou reinstale o Python e marque corretamente a opção <strong>PATH</strong>.
+    </p>
+
+    <h4>💡 Dica profissional</h4>
+    <p>
+        Após instalar, reinicie o computador para garantir que tudo funcione corretamente.
+    </p>
+    <div class="passo">
+    <h3>⚙️ PASSO 2: Escolher uma IDE + Instalar o PyAutoGUI</h3>
+
+    <p>
+        Agora que você já tem o Python instalado, vamos preparar o ambiente para programar
+        de forma simples e prática.
+    </p>
+
+    <h4>💻 1. O que é uma IDE?</h4>
+    <p>
+        IDE é um programa onde você escreve e executa seus códigos Python.
+        É como um "bloco de notas inteligente".
+    </p>
+
+    <h4>🏆 2. Melhor IDE para iniciantes</h4>
+    <p>
+        Recomendamos usar o <strong>VS Code (Visual Studio Code)</strong>, pois é:
+    </p>
+
+    <ul>
+        <li>✔ Leve e rápido</li>
+        <li>✔ Fácil de usar</li>
+        <li>✔ Gratuito</li>
+        <li>✔ Muito usado no mercado</li>
+    </ul>
+
+    <h4>⬇️ 3. Baixar o VS Code</h4>
+    <p>
+        Acesse o site oficial:
+        <br>
+        👉 https://code.visualstudio.com
+    </p>
+
+    <p>
+        Clique em <strong>Download</strong> e instale normalmente.
+    </p>
+
+    <h4>🧩 4. Instalar extensão do Python</h4>
+    <p>
+        Abra o VS Code e:
+    </p>
+
+    <ul>
+        <li>Clique em "Extensões" (ícone de quadrado)</li>
+        <li>Pesquise por <strong>Python</strong></li>
+        <li>Instale a extensão oficial</li>
+    </ul>
+    <div class="passo">
+
+    <h4>🧩 Instalar a extensão do Python (Na prática)</h4>
+
+    <p>
+        Agora vamos fazer isso juntos, passo a passo como se você estivesse mexendo no VS Code.
+    </p>
+
+    <h4>👆 PASSO 1: Abrir a aba de Extensões</h4>
+    <p>
+        Olhe para o lado esquerdo do VS Code. Você verá vários ícones.
+    </p>
+
+    <p>
+        Clique no ícone que parece <strong>4 quadradinhos</strong> (Extensões).
+    </p>
+
+    <p>
+        💡 Dica: você também pode usar o atalho:
+    </p>
+
+    <pre>Ctrl + Shift + X</pre>
+
+
+    <h4>🔍 PASSO 2: Pesquisar pela extensão</h4>
+    <p>
+        Vai aparecer uma barra de busca no topo.
+    </p>
+
+    <p>Digite exatamente:</p>
+
+    <pre>Python</pre>
+
+    <p>
+        Pressione <strong>Enter</strong>.
+    </p>
+
+
+    <h4>📌 PASSO 3: Escolher a extensão correta</h4>
+    <p>
+        Procure pela extensão que tenha:
+    </p>
+
+    <ul>
+        <li>Nome: <strong>Python</strong></li>
+        <li>Autor: <strong>Microsoft</strong></li>
+    </ul>
+
+    <p>
+        ⚠️ Muito importante: não instale qualquer uma, escolha a oficial.
+    </p>
+
+
+    <h4>⬇️ PASSO 4: Instalar</h4>
+    <p>
+        Clique no botão azul:
+    </p>
+
+    <pre>Install</pre>
+
+    <p>
+        Aguarde alguns segundos.
+    </p>
+
+
+    <h4>🔄 PASSO 5: Finalizar</h4>
+    <p>
+        Após instalar, pode aparecer um botão:
+    </p>
+
+    <pre>Reload</pre>
+
+    <p>
+        Clique nele para reiniciar o VS Code.
+    </p>
+
+
+    <h4>✅ TESTE RÁPIDO (pra ver se deu certo)</h4>
+
+    <ol>
+        <li>Crie um arquivo chamado <strong>teste.py</strong></li>
+        <li>Digite:</li>
+    </ol>
+
+    <pre>
+print("Funcionando!")
+    </pre>
+
+    <ol start="3">
+        <li>Clique em executar ▶️</li>
+    </ol>
+
+    <p>Se aparecer no terminal:</p>
+
+    <pre>Funcionando!</pre>
+
+    <p>
+        🎉 Pronto! A extensão está instalada corretamente.
+    </p>
+
+
+    <h4>🚨 Se der erro</h4>
+
+    <ul>
+        <li>Reinstale a extensão</li>
+        <li>Verifique se o Python está instalado</li>
+        <div class="passo">
+
+    <h4>✅ Verificar se o Python está instalado (Passo a Passo)</h4>
+
+    <p>
+        Antes de continuar, você precisa confirmar que o Python está funcionando corretamente no seu computador.
+    </p>
+
+    <h4>🖥️ PASSO 1: Abrir o Prompt de Comando (CMD)</h4>
+
+    <p>Siga um desses métodos:</p>
+
+    <ul>
+        <li>Pressione <strong>Windows + R</strong>, digite <strong>cmd</strong> e pressione Enter</li>
+        <li>Ou pesquise por <strong>Prompt de Comando</strong> no menu iniciar</li>
+    </ul>
+
+
+    <h4>⌨️ PASSO 2: Digitar o comando</h4>
+
+    <p>No CMD, digite:</p>
+
+    <pre>python --version</pre>
+
+    <p>e pressione Enter.</p>
+
+
+    <h4>✅ PASSO 3: Resultado esperado</h4>
+
+    <p>Se estiver tudo certo, aparecerá algo assim:</p>
+
+    <pre>Python 3.12.0</pre>
+
+    <p>
+        🎉 Isso significa que o Python está instalado corretamente!
+    </p>
+
+
+    <h4>🚨 Se NÃO funcionar</h4>
+
+    <p>Se aparecer erro como:</p>
+
+    <pre>'python' não é reconhecido como um comando interno</pre>
+
+    <p>tente este comando:</p>
+
+    <pre>py --version</pre>
+
+    <p>
+        Se funcionar com <strong>py</strong>, o Python está instalado, mas não está configurado no PATH.
+    </p>
+
+
+    <h4>🔧 Como corrigir (se der erro)</h4>
+
+    <ul>
+        <li>Reinstale o Python</li>
+        <li>Marque a opção <strong>"Add Python to PATH"</strong></li>
+    </ul>
+
+
+    <h4>💡 Teste extra (recomendado)</h4>
+
+    <p>Digite:</p>
+
+    <pre>python</pre>
+
+    <p>Se aparecer algo assim:</p>
+
+    <pre>
+>>>
+    </pre>
+
+    <p>
+        Você entrou no modo interativo do Python (tudo funcionando).
+    </p>
+
+    <p>Digite isso para testar:</p>
+
+    <pre>print("Python funcionando!")</pre>
+
+    <p>Para sair:</p>
+
+    <pre>exit()</pre>
+
+
+    <h4>🎯 Dica profissional</h4>
+
+    <p>
+        Sempre teste o Python antes de instalar qualquer biblioteca.
+        Isso evita erros e economiza muito tempo.
+    </p>
+
+</div>
+        <li>Feche e abra o VS Code novamente</li>
+    </ul>
+
+    <h4>💡 Dica profissional</h4>
+    <p>
+        Essa extensão vai te ajudar com sugestões automáticas e evitar erros enquanto você digita.
+    </p>
+
+</div>
+
+    <h4>📂 5. Criar seu primeiro arquivo</h4>
+    <p>
+        Crie um arquivo com nome:
+    </p>
+
+    <pre>bot.py</pre>
+
+    <h4>📦 6. Instalar o PyAutoGUI</h4>
+    <p>
+        Agora vamos instalar a biblioteca responsável pela automação.
+    </p>
+
+    <p>Abra o terminal (CMD ou terminal do VS Code) e digite:</p>
+    <div class="passo">
+
+    <h4>💻 Como abrir o terminal no VS Code (Passo a Passo)</h4>
+
+    <p>
+        O terminal do VS Code é onde você vai executar seus códigos e instalar bibliotecas.
+        Vamos aprender a abrir da forma mais rápida.
+    </p>
+
+    <h4>⌨️ Método 1: Atalho do teclado (mais rápido)</h4>
+
+    <p>Pressione:</p>
+
+    <pre>Ctrl + '</pre>
+
+    <p>
+        ✔ Essa tecla ( ' ) fica ao lado do número 1 no teclado  
+        ✔ O terminal vai abrir na parte inferior automaticamente
+    </p>
+
+
+    <h4>🖱️ Método 2: Pelo menu</h4>
+
+    <ol>
+        <li>Clique em <strong>Terminal</strong> no topo</li>
+        <li>Clique em <strong>Novo Terminal</strong></li>
+    </ol>
+
+    <p>✅ O terminal aparecerá na parte de baixo da tela.</p>
+
+
+    <h4>📍 O que acontece quando você abre o terminal?</h4>
+
+    <p>
+        Ele já abre na pasta do seu projeto automaticamente.
+    </p>
+
+    <p>Exemplo:</p>
+
+    <pre>C:\Users\SeuNome\MeusProjetosPython></pre>
+
+
+    <h4>⚙️ Usando o terminal na prática</h4>
+
+    <p>Agora você pode digitar comandos como:</p>
+
+    <pre>python --version</pre>
+
+    <pre>pip install pyautogui</pre>
+
+    <p>
+        Basta digitar e pressionar <strong>Enter</strong>.
+    </p>
+
+
+    <h4>🚨 Se o atalho não funcionar</h4>
+
+    <ul>
+        <li>Tente: <strong>Ctrl + Shift + '</strong></li>
+        <li>Ou abra pelo menu "Terminal"</li>
+    </ul>
+
+
+    <h4>💡 Dica profissional</h4>
+
+    <p>
+        Sempre use o terminal do VS Code, pois ele facilita muito o desenvolvimento
+        e evita erros de caminho de arquivos.
+    </p>
+
+</div>
+
+    <pre>pip install pyautogui</pre>
+
+    <h4>⏳ 7. Aguardar instalação</h4>
+    <p>
+        Aguarde alguns segundos até aparecer mensagem de sucesso.
+    </p>
+
+    <h4>✅ 8. Testar se funcionou</h4>
+    <p>
+        No seu arquivo <strong>bot.py</strong>, digite:
+    </p>
+
+    <pre>
+import pyautogui
+
+print("PyAutoGUI funcionando!")
+    </pre>
+
+    <p>
+        Execute o arquivo. Se aparecer a mensagem, deu tudo certo 🎉
+    </p>
+    <div class="passo">
+
+    <h4>▶️ Como executar o código Python facilmente no VS Code</h4>
+
+    <p>
+        Agora que você criou seu arquivo, vamos aprender a executar de forma simples e rápida.
+    </p>
+
+    <h4>⚡ Método 1: Botão de executar (MAIS FÁCIL)</h4>
+
+    <p>
+        Depois de instalar a extensão Python, aparece um botão ▶️ no canto superior direito.
+    </p>
+
+    <p>
+        Basta clicar nele para rodar seu código automaticamente.
+    </p>
+
+    <p>
+        ✅ O resultado aparece no terminal abaixo.
+    </p>
+
+
+    <h4>🧩 Se o botão ▶️ NÃO aparecer</h4>
+
+    <p>Você precisa instalar esta extensão:</p>
+
+    <ul>
+        <li><strong>Python (Microsoft)</strong></li>
+    </ul>
+
+    <p>
+        🔍 Para instalar:
+    </p>
+
+    <ol>
+        <li>Pressione <strong>Ctrl + Shift + X</strong></li>
+        <li>Pesquise: <strong>Python</strong></li>
+        <li>Instale a extensão oficial da Microsoft</li>
+    </ol>
+
+
+    <h4>🚀 Método 2: Clique com botão direito</h4>
+
+    <ol>
+        <li>Clique com o botão direito dentro do código</li>
+        <li>Clique em:</li>
+    </ol>
+
+    <pre>Run Python File in Terminal</pre>
+
+
+    <h4>⌨️ Método 3: Atalho rápido</h4>
+
+    <p>
+        Pressione:
+    </p>
+
+    <pre>F5</pre>
+
+    <p>
+        Ou:
+    </p>
+
+    <pre>Ctrl + F5</pre>
+
+    <p>
+        ✔ F5 → executa com depuração  
+        ✔ Ctrl + F5 → executa direto (mais rápido)
+    </p>
+
+
+    <h4>💡 Extensão extra (RECOMENDADO)</h4>
+
+    <p>
+        Para facilitar ainda mais, instale:
+    </p>
+
+    <ul>
+        <li><strong>Code Runner</strong></li>
+    </ul>
+
+    <p>
+        🔥 Essa extensão adiciona um botão ▶️ mais simples e rápido.
+    </p>
+
+    <h4>Como instalar:</h4>
+
+    <ol>
+        <li>Pressione <strong>Ctrl + Shift + X</strong></li>
+        <li>Pesquise: <strong>Code Runner</strong></li>
+        <li>Clique em <strong>Install</strong></li>
+    </ol>
+
+
+    <h4>▶️ Executando com Code Runner</h4>
+
+    <p>
+        Depois de instalar, aparece um botão ▶️ no canto superior direito.
+    </p>
+
+    <p>
+        Clique e seu código roda instantaneamente.
+    </p>
+
+
+    <h4>🧪 Exemplo prático</h4>
+
+    <pre>
+print("Python funcionando!")
+    </pre>
+
+    <p>
+        Se aparecer no terminal:
+    </p>
+
+    <pre>Python funcionando!</pre>
+
+    <p>
+        🎉 Tudo funcionando perfeitamente!
+    </p>
+
+
+    <h4>🏆 Melhor opção para iniciantes</h4>
+
+    <p>
+        ✔ Use <strong>Python (Microsoft)</strong> + <strong>Code Runner</strong>  
+        ✔ É a forma mais fácil e rápida de executar código
+    </p>
+
+</div>
+
+    <h4>🚨 Possíveis erros</h4>
+    <ul>
+        <li>Se "pip não reconhecido" → reinstale o Python com PATH</li>
+        <li>Se erro ao importar → tente: <strong>pip install --upgrade pyautogui</strong></li>
+    </ul>
+
+    <h4>💡 Dica profissional</h4>
+    <p>
+        Use sempre o terminal dentro do VS Code para facilitar seu trabalho.
+    </p>
+    
+</div>
+</div>
+        </p>
+
+        <h3>⚙️ PASSO 2: Instalar o PyAutoGUI</h3>
+        <p>
+            Abra o Prompt de Comando (CMD) e digite:
+        </p>
+        <pre>pip install pyautogui</pre>
+
+        <h3>📂 PASSO 3: Criar seu primeiro arquivo</h3>
+        <p>
+            Crie um arquivo chamado <strong>bot.py</strong> e abra no seu editor de código.
+        </p>
+
+        <h3>⌨️ PASSO 4: Primeiro código</h3>
+        <pre>
+import pyautogui as pg
+import time
+
+time.sleep(3)  # tempo para você abrir algo
+
+pg.write("Olá, isso é automação!")
+pg.press("enter")
+        </pre>
+
+        <h3>🖱️ PASSO 5: Automatizar clique</h3>
+        <pre>
+pg.click(500, 500)  # coordenadas da tela
+        </pre>
+
+        <h3>🚀 PASSO 6: Executar o script</h3>
+        <p>
+            No CMD, vá até a pasta do arquivo e execute:
+        </p>
+        <pre>python bot.py</pre>
+
+        <h3>🔥 Resultado</h3>
+        <p>
+            Seu computador vai digitar automaticamente e executar ações sozinho.
+            Isso é automação na prática!
+        </p>
+
+    </div>
+
+    <!-- Espaço para anúncio -->
+    
+</section>
+    </div>
+
+    <div class="modulo">
+        <h3>📌 Módulo 2: Automação no Trabalho</h3>
+        <ul>
+            <li>Automatizar Excel e Word</li>
+            <li>Preencher formulários web</li>
+            <li>Envio de e-mails automático</li>
+        </ul>
+        <section id="modulo2" class="modulo">
+    <h2>📌 Módulo 2: Automação no Trabalho (Passo a Passo)</h2>
+
+    <p>
+        Neste módulo você vai aprender como automatizar tarefas do dia a dia no trabalho,
+        economizando horas de esforço com poucos comandos.
+    </p>
+
+    <div class="conteudo">
+
+        <h3>📊 PASSO A PASSO: Automatizar Excel e Word</h3>
+        <p>Exemplo: abrir um arquivo e escrever automaticamente</p>
+
+        <pre>
+import pyautogui as pg
+import time
+
+time.sleep(5)  # tempo para abrir o Excel ou Word
+
+pg.write("Relatório automático gerado")
+pg.press("enter")
+        </pre>
+
+        <p>
+            💡 Você pode usar isso para preencher relatórios, planilhas e documentos repetitivos.
+        </p>
+
+
+        <h3>🌐 PASSO A PASSO: Preencher formulários web</h3>
+        <p>Exemplo: preencher login automaticamente</p>
+
+        <pre>
+import pyautogui as pg
+import time
+
+time.sleep(5)  # tempo para abrir o navegador
+
+pg.write("seu_email@gmail.com")
+pg.press("tab")
+pg.write("sua_senha")
+pg.press("enter")
+        </pre>
+
+        <p>
+            💡 Ideal para login automático, cadastro e tarefas repetitivas na internet.
+        </p>
+
+
+        <h3>📧 PASSO A PASSO: Envio de e-mails automático</h3>
+        <p>Exemplo simples usando automação</p>
+
+        <pre>
+import pyautogui as pg
+import time
+
+time.sleep(5)  # abrir email antes
+
+pg.write("destinatario@gmail.com")
+pg.press("tab")
+pg.write("Assunto automático")
+pg.press("tab")
+pg.write("Mensagem enviada automaticamente")
+pg.press("enter")
+        </pre>
+
+        <p>
+            💡 Você pode enviar dezenas de e-mails em segundos sem esforço manual.
+        </p>
+
+    </div>
+
+   
+</section>
+    </div>
+
+   
+
+    <div class="modulo">
+        <h3>📌 Módulo 3: Automação Pessoal</h3>
+        <ul>
+            <li>Organizar arquivos</li>
+            <li>Backup automático</li>
+            <li>Monitorar preços online</li>
+        </ul>
+        <section id="modulo3" class="modulo">
+    <h2>📌 Módulo 3: Automação Pessoal (Passo a Passo)</h2>
+
+    <p>
+        Automatize tarefas do seu dia a dia e ganhe mais tempo com soluções simples em Python.
+    </p>
+
+    <div class="conteudo">
+
+        <h3>📂 PASSO A PASSO: Organizar arquivos automaticamente</h3>
+        <p>Exemplo: mover arquivos para pastas específicas</p>
+
+        <pre>
+import os
+import shutil
+
+pasta_origem = "C:/Downloads"
+pasta_destino = "C:/Imagens"
+
+for arquivo in os.listdir(pasta_origem):
+    if arquivo.endswith(".jpg"):
+        shutil.move(pasta_origem + "/" + arquivo, pasta_destino)
+        </pre>
+
+        <p>
+            💡 Organize automaticamente seus downloads por tipo (imagens, PDFs, etc).
+        </p>
+
+
+        <h3>💾 PASSO A PASSO: Backup automático</h3>
+        <p>Exemplo: copiar arquivos importantes</p>
+
+        <pre>
+import shutil
+
+origem = "C:/Documentos"
+destino = "D:/Backup"
+
+shutil.copytree(origem, destino)
+        </pre>
+
+        <p>
+            💡 Proteja seus arquivos criando backups automáticos regularmente.
+        </p>
+
+
+        <h3>💰 PASSO A PASSO: Monitorar preços online</h3>
+        <p>Exemplo simples de captura de dados de um site</p>
+
+        <pre>
+import requests
+from bs4 import BeautifulSoup
+
+url = "https://site.com/produto"
+pagina = requests.get(url)
+
+soup = BeautifulSoup(pagina.text, "html.parser")
+
+preco = soup.find("span", class_="preco").text
+print("Preço atual:", preco)
+        </pre>
+
+        <p>
+            💡 Você pode monitorar preços e até criar alertas quando baixar.
+        </p>
+
+    </div>
+
+   
+</section>
+        
+    </div>
+
+    <div class="modulo">
+        <h3>📌 Módulo 4: Projetos Reais</h3>
+        <ul>
+            <li>Bot para WhatsApp</li>
+            <li>Automação de redes sociais</li>
+            <li>Coleta de dados simples</li>
+        </ul>
+        <section id="modulo4" class="modulo">
+    <h2>📌 Módulo 4: Projetos Reais (Passo a Passo)</h2>
+
+    <p>
+        Agora você vai aplicar tudo em projetos reais que podem economizar tempo
+        e até gerar renda.
+    </p>
+
+    <div class="conteudo">
+
+        <h3>📱 PASSO A PASSO: Bot para WhatsApp</h3>
+        <p>Exemplo: enviar mensagem automática</p>
+
+        <pre>
+import pyautogui as pg
+import time
+
+time.sleep(5)  # tempo para abrir o WhatsApp Web
+
+pg.write("Olá, essa mensagem é automática!")
+pg.press("enter")
+        </pre>
+
+        <p>
+            💡 Ideal para atendimento automático, respostas rápidas e divulgação.
+        </p>
+
+
+        <h3>📲 PASSO A PASSO: Automação de redes sociais</h3>
+        <p>Exemplo: postar ou comentar automaticamente</p>
+
+        <pre>
+import pyautogui as pg
+import time
+
+time.sleep(5)  # abrir rede social antes
+
+pg.write("Post automático 🚀")
+pg.press("enter")
+        </pre>
+
+        <p>
+            💡 Pode ser usado para marketing digital, afiliados e crescimento de páginas.
+        </p>
+
+
+        <h3>🌐 PASSO A PASSO: Coleta de dados simples</h3>
+        <p>Exemplo: pegar informações de um site</p>
+
+        <pre>
+import requests
+from bs4 import BeautifulSoup
+
+url = "https://site.com"
+res = requests.get(url)
+
+soup = BeautifulSoup(res.text, "html.parser")
+
+titulos = soup.find_all("h2")
+
+for t in titulos:
+    print(t.text)
+        </pre>
+
+        <p>
+            💡 Use isso para análise de mercado, produtos e oportunidades online.
+        </p>
+
+    </div>
+
+   
+</section>
+    </div>
+</section>
+
+<section id="cta">
+    <h2>🔥 Comece Agora</h2>
+    <p>Transforme tarefas repetitivas em automações inteligentes</p>
+    <button onclick="comprar()">QUERO APRENDER</button>
+</section>
+
+
+
+<footer>
+    <p>© 2026 Automação com Python</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
